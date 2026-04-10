@@ -1,0 +1,96 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.39.0.0
+Copyright (C) 2023 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 1 wcx1287242353@126.com, 1, LIC=HN0AE-5TBXM-BSNYX-HPI7Y-R07QK-EKNBQ
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.39.0.0
+Toolchain Path:  E:\Keil5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.39.0.0
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.2.0.0
+Dialog DLL:      TCM.DLL V1.56.4.0
+ 
+<h2>Project:</h2>
+d:\STM32Project\HC-SR04 and ds18b20\MDK-ARM\HC-SR04 and ds18b20.uvprojx
+Project File Date:  04/11/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'E:\Keil5\ARM\ARMCC\Bin'
+Build target 'HC-SR04 and ds18b20'
+compiling app_rtos_config.c...
+icode\app_rtos_config.c(1): warning:  #1-D: last line of file ends without a newline
+  #include "app_rtos_config.h"
+icode\app_rtos_config.c: 1 warning, 0 errors
+compiling oled_task.c...
+icode\hcsr04_task.h(14): warning:  #1-D: last line of file ends without a newline
+  #endif // HCSR04_TASK_H
+icode\ds18b20_task.h(14): warning:  #1-D: last line of file ends without a newline
+  #endif // DS18B20_TASK_H
+icode\oled_task.c: 2 warnings, 0 errors
+compiling key_task.c...
+icode\key_task.h(21): warning:  #1-D: last line of file ends without a newline
+  #endif // KEY_TASK_H
+icode\key_task.c(90): warning:  #1-D: last line of file ends without a newline
+  }
+icode\key_task.c: 2 warnings, 0 errors
+compiling hcsr04_task.c...
+icode\hcsr04_task.h(14): warning:  #1-D: last line of file ends without a newline
+  #endif // HCSR04_TASK_H
+icode\hcsr04_task.c(165): warning:  #1-D: last line of file ends without a newline
+  }
+icode\hcsr04_task.c: 2 warnings, 0 errors
+compiling ds18b20_task.c...
+icode\ds18b20_task.h(14): warning:  #1-D: last line of file ends without a newline
+  #endif // DS18B20_TASK_H
+icode\ds18b20_task.c(102): warning:  #1-D: last line of file ends without a newline
+  }
+icode\ds18b20_task.c: 2 warnings, 0 errors
+compiling freertos.c...
+./icode/key_task.h(21): warning:  #1-D: last line of file ends without a newline
+  #endif // KEY_TASK_H
+./icode/hcsr04_task.h(14): warning:  #1-D: last line of file ends without a newline
+  #endif // HCSR04_TASK_H
+./icode/ds18b20_task.h(14): warning:  #1-D: last line of file ends without a newline
+  #endif // DS18B20_TASK_H
+../Core/Src/freertos.c: 3 warnings, 0 errors
+linking...
+Program Size: Code=25728 RO-data=3408 RW-data=200 ZI-data=14520  
+FromELF: creating hex file...
+"temp_control\temp_control.axf" - 0 Error(s), 12 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                https://www.keil.com/pack/ARM.CMSIS.6.1.0.pack
+                ARM::CMSIS@6.1.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 6.1.0
+
+Package Vendor: Keil
+                http://www.keil.com/pack/Keil.STM32F1xx_DFP.2.2.0.pack
+                Keil::STM32F1xx_DFP@2.2.0
+                STMicroelectronics STM32F1 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  ./RTE/_HC-SR04_and_ds18b20
+  E:/Keil5/ARM/PACK/ARM/CMSIS/6.1.0/CMSIS/Core/Include
+  E:/Keil5/ARM/PACK/Keil/STM32F1xx_DFP/2.2.0/Device/Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE@6.1.0
+      Include file:  CMSIS/Core/Include/tz_context.h
+Build Time Elapsed:  00:00:02
+</pre>
+</body>
+</html>
