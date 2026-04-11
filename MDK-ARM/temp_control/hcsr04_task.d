@@ -15,6 +15,7 @@ temp_control\hcsr04_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/l
 temp_control\hcsr04_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h
 temp_control\hcsr04_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/semphr.h
 temp_control\hcsr04_task.o: icode\task\app_rtos_config.h
+temp_control\hcsr04_task.o: icode\task\ds18b20_task.h
 temp_control\hcsr04_task.o: ../Core/Inc/tim.h
 temp_control\hcsr04_task.o: ../Core/Inc/main.h
 temp_control\hcsr04_task.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h

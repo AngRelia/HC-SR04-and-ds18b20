@@ -717,7 +717,7 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x69D7CA13)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x69D7CA13)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x69D7CA13)
 F (.\icode\task\ds18b20_task.h)(0x69D933F3)()
-F (.\icode\task\hcsr04_task.c)(0x69D93049)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./icode/task -I ./icode/driver -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 --no-multibyte-chars-I.\RTE\_HC-SR04_and_ds18b20-IE:\Keil5\ARM\PACK\ARM\CMSIS\6.1.0\CMSIS\Core\Include-IE:\Keil5\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-D__UVISION_VERSION="539" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o temp_control\hcsr04_task.o --omf_browse temp_control\hcsr04_task.crf --depend temp_control\hcsr04_task.d)
+F (.\icode\task\hcsr04_task.c)(0x69DA8967)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./icode/task -I ./icode/driver -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 --no-multibyte-chars-I.\RTE\_HC-SR04_and_ds18b20-IE:\Keil5\ARM\PACK\ARM\CMSIS\6.1.0\CMSIS\Core\Include-IE:\Keil5\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-D__UVISION_VERSION="539" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o temp_control\hcsr04_task.o --omf_browse temp_control\hcsr04_task.crf --depend temp_control\hcsr04_task.d)
 I (icode\task\hcsr04_task.h)(0x69D93048)
 I (E:\Keil5\ARM\ARMCC\include\stdint.h)(0x6025237E)
 I (E:\Keil5\ARM\ARMCC\include\stdbool.h)(0x6025237C)
@@ -734,6 +734,7 @@ I (../Middlewares/Third_Party/FreeRTOS/Source/include/list.h)(0x69D7CA16)
 I (../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h)(0x69D7CA16)
 I (../Middlewares/Third_Party/FreeRTOS/Source/include/semphr.h)(0x69D7CA16)
 I (icode\task\app_rtos_config.h)(0x69DA5429)
+I (icode\task\ds18b20_task.h)(0x69D933F3)
 I (../Core/Inc/tim.h)(0x69DA437A)
 I (../Core/Inc/main.h)(0x69DA5429)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x69D7CA13)
