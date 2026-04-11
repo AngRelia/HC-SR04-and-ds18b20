@@ -1,5 +1,5 @@
-temp_control\ds18b20.o: icode\DS18B20.c
-temp_control\ds18b20.o: icode\DS18B20.h
+temp_control\ds18b20.o: icode\driver\DS18B20.c
+temp_control\ds18b20.o: icode\driver\DS18B20.h
 temp_control\ds18b20.o: ../Core/Inc/main.h
 temp_control\ds18b20.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
 temp_control\ds18b20.o: ../Core/Inc/stm32f1xx_hal_conf.h
@@ -29,4 +29,4 @@ temp_control\ds18b20.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h
 temp_control\ds18b20.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h
 temp_control\ds18b20.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h
 temp_control\ds18b20.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h
-temp_control\ds18b20.o: icode\OneWire.h
+temp_control\ds18b20.o: icode\driver\OneWire.h

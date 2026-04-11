@@ -1,5 +1,5 @@
-temp_control\hcsr04_task.o: icode\hcsr04_task.c
-temp_control\hcsr04_task.o: icode\hcsr04_task.h
+temp_control\hcsr04_task.o: icode\task\hcsr04_task.c
+temp_control\hcsr04_task.o: icode\task\hcsr04_task.h
 temp_control\hcsr04_task.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
 temp_control\hcsr04_task.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stdbool.h
 temp_control\hcsr04_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
@@ -14,7 +14,7 @@ temp_control\hcsr04_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/t
 temp_control\hcsr04_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
 temp_control\hcsr04_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h
 temp_control\hcsr04_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/semphr.h
-temp_control\hcsr04_task.o: icode\app_rtos_config.h
+temp_control\hcsr04_task.o: icode\task\app_rtos_config.h
 temp_control\hcsr04_task.o: ../Core/Inc/tim.h
 temp_control\hcsr04_task.o: ../Core/Inc/main.h
 temp_control\hcsr04_task.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h

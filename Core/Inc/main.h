@@ -63,6 +63,8 @@ void Error_Handler(void);
 #define KEY_2_GPIO_Port GPIOA
 #define ONEWIRE_Pin GPIO_PIN_0
 #define ONEWIRE_GPIO_Port GPIOB
+#define Buzzer_Pin GPIO_PIN_12
+#define Buzzer_GPIO_Port GPIOB
 #define HC_SR04_TRIG_Pin GPIO_PIN_12
 #define HC_SR04_TRIG_GPIO_Port GPIOA
 #define OLED_SCL_Pin GPIO_PIN_8

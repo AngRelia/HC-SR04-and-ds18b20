@@ -39,8 +39,10 @@ temp_control\freertos.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_e
 temp_control\freertos.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h
 temp_control\freertos.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os.h
 temp_control\freertos.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.h
-temp_control\freertos.o: ./icode/key_task.h
+temp_control\freertos.o: ./icode/task/key_task.h
 temp_control\freertos.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stdbool.h
-temp_control\freertos.o: ./icode/hcsr04_task.h
-temp_control\freertos.o: ./icode/ds18b20_task.h
-temp_control\freertos.o: ./icode/oled_task.h
+temp_control\freertos.o: ./icode/task/hcsr04_task.h
+temp_control\freertos.o: ./icode/task/ds18b20_task.h
+temp_control\freertos.o: ./icode/task/encoder_task.h
+temp_control\freertos.o: ./icode/task/buzzer_task.h
+temp_control\freertos.o: ./icode/task/oled_task.h

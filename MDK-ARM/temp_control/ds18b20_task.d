@@ -1,5 +1,5 @@
-temp_control\ds18b20_task.o: icode\ds18b20_task.c
-temp_control\ds18b20_task.o: icode\ds18b20_task.h
+temp_control\ds18b20_task.o: icode\task\ds18b20_task.c
+temp_control\ds18b20_task.o: icode\task\ds18b20_task.h
 temp_control\ds18b20_task.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
 temp_control\ds18b20_task.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stdbool.h
 temp_control\ds18b20_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
@@ -14,8 +14,8 @@ temp_control\ds18b20_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/
 temp_control\ds18b20_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
 temp_control\ds18b20_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/semphr.h
 temp_control\ds18b20_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h
-temp_control\ds18b20_task.o: icode\app_rtos_config.h
-temp_control\ds18b20_task.o: icode\DS18B20.h
+temp_control\ds18b20_task.o: icode\task\app_rtos_config.h
+temp_control\ds18b20_task.o: ./icode/driver/DS18B20.h
 temp_control\ds18b20_task.o: ../Core/Inc/main.h
 temp_control\ds18b20_task.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
 temp_control\ds18b20_task.o: ../Core/Inc/stm32f1xx_hal_conf.h

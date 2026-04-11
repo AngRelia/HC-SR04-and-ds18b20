@@ -1,5 +1,5 @@
-temp_control\fan.o: icode\fan.c
-temp_control\fan.o: icode\fan.h
+temp_control\fan.o: icode\driver\fan.c
+temp_control\fan.o: icode\driver\fan.h
 temp_control\fan.o: ../Core/Inc/main.h
 temp_control\fan.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
 temp_control\fan.o: ../Core/Inc/stm32f1xx_hal_conf.h
@@ -29,4 +29,4 @@ temp_control\fan.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h
 temp_control\fan.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h
 temp_control\fan.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h
 temp_control\fan.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h
-temp_control\fan.o: icode\pwm.h
+temp_control\fan.o: icode\driver\pwm.h

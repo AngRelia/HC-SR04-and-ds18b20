@@ -1,5 +1,5 @@
-temp_control\pwm.o: icode\pwm.c
-temp_control\pwm.o: icode\pwm.h
+temp_control\pwm.o: icode\driver\pwm.c
+temp_control\pwm.o: icode\driver\pwm.h
 temp_control\pwm.o: ../Core/Inc/main.h
 temp_control\pwm.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
 temp_control\pwm.o: ../Core/Inc/stm32f1xx_hal_conf.h

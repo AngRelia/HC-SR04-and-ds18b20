@@ -28,6 +28,8 @@
 #include "key_task.h"
 #include "hcsr04_task.h"
 #include "ds18b20_task.h"
+#include "encoder_task.h"
+#include "buzzer_task.h"
 #include "oled_task.h"
 
 /* USER CODE END Includes */
@@ -77,6 +79,8 @@ void MX_FREERTOS_Init(void) {
   /* USER CODE BEGIN Init */
   HCSR04_TaskInit();
   DS18B20_TaskInit();
+  Encoder_TaskInit();
+  Buzzer_TaskInit();
   OLED_TaskInit();
   Key_TaskInit();
   /* USER CODE END Init */

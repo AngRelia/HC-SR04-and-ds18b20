@@ -1,5 +1,5 @@
-temp_control\delay.o: icode\delay.c
-temp_control\delay.o: icode\delay.h
+temp_control\delay.o: icode\driver\delay.c
+temp_control\delay.o: icode\driver\delay.h
 temp_control\delay.o: ../Core/Inc/main.h
 temp_control\delay.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
 temp_control\delay.o: ../Core/Inc/stm32f1xx_hal_conf.h

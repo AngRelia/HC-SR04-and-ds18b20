@@ -1,5 +1,5 @@
-temp_control\oled_task.o: icode\oled_task.c
-temp_control\oled_task.o: icode\oled_task.h
+temp_control\oled_task.o: icode\task\oled_task.c
+temp_control\oled_task.o: icode\task\oled_task.h
 temp_control\oled_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
 temp_control\oled_task.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
 temp_control\oled_task.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
@@ -11,9 +11,11 @@ temp_control\oled_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RV
 temp_control\oled_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
 temp_control\oled_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
 temp_control\oled_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
-temp_control\oled_task.o: icode\app_rtos_config.h
-temp_control\oled_task.o: icode\OLED.h
-temp_control\oled_task.o: icode\OLED_Data.h
-temp_control\oled_task.o: icode\hcsr04_task.h
+temp_control\oled_task.o: icode\task\app_rtos_config.h
+temp_control\oled_task.o: ./icode/driver/OLED.h
+temp_control\oled_task.o: ./icode/driver/OLED_Data.h
+temp_control\oled_task.o: icode\task\hcsr04_task.h
 temp_control\oled_task.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stdbool.h
-temp_control\oled_task.o: icode\ds18b20_task.h
+temp_control\oled_task.o: icode\task\ds18b20_task.h
+temp_control\oled_task.o: icode\task\encoder_task.h
+temp_control\oled_task.o: icode\task\buzzer_task.h

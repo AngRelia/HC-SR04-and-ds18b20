@@ -1,5 +1,5 @@
-temp_control\key_task.o: icode\key_task.c
-temp_control\key_task.o: icode\key_task.h
+temp_control\key_task.o: icode\task\key_task.c
+temp_control\key_task.o: icode\task\key_task.h
 temp_control\key_task.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
 temp_control\key_task.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stdbool.h
 temp_control\key_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
@@ -13,7 +13,7 @@ temp_control\key_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_
 temp_control\key_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
 temp_control\key_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
 temp_control\key_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h
-temp_control\key_task.o: icode\app_rtos_config.h
+temp_control\key_task.o: icode\task\app_rtos_config.h
 temp_control\key_task.o: ../Core/Inc/main.h
 temp_control\key_task.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
 temp_control\key_task.o: ../Core/Inc/stm32f1xx_hal_conf.h

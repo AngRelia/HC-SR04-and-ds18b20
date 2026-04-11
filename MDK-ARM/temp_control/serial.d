@@ -1,5 +1,5 @@
-temp_control\serial.o: icode\Serial.c
-temp_control\serial.o: icode\Serial.h
+temp_control\serial.o: icode\driver\Serial.c
+temp_control\serial.o: icode\driver\Serial.h
 temp_control\serial.o: ../Core/Inc/main.h
 temp_control\serial.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
 temp_control\serial.o: ../Core/Inc/stm32f1xx_hal_conf.h

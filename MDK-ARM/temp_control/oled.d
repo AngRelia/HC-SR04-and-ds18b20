@@ -1,4 +1,4 @@
-temp_control\oled.o: icode\OLED.c
+temp_control\oled.o: icode\driver\OLED.c
 temp_control\oled.o: ../Core/Inc/main.h
 temp_control\oled.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
 temp_control\oled.o: ../Core/Inc/stm32f1xx_hal_conf.h
@@ -28,8 +28,8 @@ temp_control\oled.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h
 temp_control\oled.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h
 temp_control\oled.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h
 temp_control\oled.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h
-temp_control\oled.o: icode\OLED.h
-temp_control\oled.o: icode\OLED_Data.h
+temp_control\oled.o: icode\driver\OLED.h
+temp_control\oled.o: icode\driver\OLED_Data.h
 temp_control\oled.o: E:\Keil5\ARM\ARMCC\Bin\..\include\string.h
 temp_control\oled.o: E:\Keil5\ARM\ARMCC\Bin\..\include\math.h
 temp_control\oled.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stdio.h

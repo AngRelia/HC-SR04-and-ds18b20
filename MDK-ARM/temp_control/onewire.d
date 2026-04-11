@@ -1,5 +1,5 @@
-temp_control\onewire.o: icode\OneWire.c
-temp_control\onewire.o: icode\OneWire.h
+temp_control\onewire.o: icode\driver\OneWire.c
+temp_control\onewire.o: icode\driver\OneWire.h
 temp_control\onewire.o: ../Core/Inc/main.h
 temp_control\onewire.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
 temp_control\onewire.o: ../Core/Inc/stm32f1xx_hal_conf.h
