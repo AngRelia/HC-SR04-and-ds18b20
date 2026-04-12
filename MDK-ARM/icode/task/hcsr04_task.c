@@ -28,7 +28,8 @@ static float s_latestDistanceCm = -1.0f; // 缓存最新结果，-1代表没测到
 #define HCSR04_FILTER_WINDOW_SIZE       5U
 #define HCSR04_DEFAULT_TEMP_C           20.0f
 #define HCSR04_MIN_PULSE_US             100U
-#define HCSR04_MAX_PULSE_US             25000U
+#define HCSR04_MAX_PULSE_US             25000U  // 约对应 400cm，超出这个范围基本上就是无效数据了
+#define HCSR04_MAX_DISPLAY_CM           400.0f
 
 static float s_filterWindow[HCSR04_FILTER_WINDOW_SIZE];
 static uint8_t s_filterCount = 0;
@@ -134,6 +135,13 @@ static void HCSR04_TaskEntry(void *pvParameters)
                 // 收到数据，用互斥锁保护并更新到全局变量，供外部读取
                 xSemaphoreTake(xHcsr04Mutex, portMAX_DELAY);
                 s_latestDistanceCm = filtered_cm;
+                xSemaphoreGive(xHcsr04Mutex);
+            }
+            else if (pulse_us > HCSR04_MAX_PULSE_US)
+            {
+                // 远距离超上限时，显示为上限值而不是 N/A
+                xSemaphoreTake(xHcsr04Mutex, portMAX_DELAY);
+                s_latestDistanceCm = HCSR04_MAX_DISPLAY_CM;
                 xSemaphoreGive(xHcsr04Mutex);
             }
             else
